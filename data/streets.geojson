@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Невский проспект"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [30.355, 59.934]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Литейный проспект"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [30.360, 59.935]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Садовая улица"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [30.310, 59.927]
+      }
+    }
+  ]
+}
